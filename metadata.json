@@ -1,0 +1,6 @@
+{
+  "name": "Atelier Mara — Salon Booking Demo",
+  "description": "An interactive demonstration of a modern hair salon booking experience and staff schedule dashboard using local sample data.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
